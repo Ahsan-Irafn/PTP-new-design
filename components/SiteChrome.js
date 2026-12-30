@@ -13,7 +13,7 @@ export function Header() {
   return <header className="header">
     <div className="shell header-inner">
       <Link className="brand" href="/" aria-label="Practical Training Pathways home" onClick={() => setOpen(false)}>
-        <img src={assets.logo} alt="Practical Training Pathways" width="180" height="70" />
+        <img src={assets.logo} alt="Practical Training Pathways" width="700" height="155" />
       </Link>
       <button className="mobile-toggle" aria-label="Toggle navigation" aria-expanded={open} onClick={() => {setOpen(!open);setDrop(false);}}>{open ? "Close ×" : "Menu ☰"}</button>
       <nav className={open ? "nav open" : "nav"} aria-label="Primary navigation">
